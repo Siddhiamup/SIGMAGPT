@@ -1,0 +1,40 @@
+###
+POST http://localhost:8080/test HTTP/1.1
+content-Type: application/json
+
+{
+    "message":"Good Evening"
+
+}
+###
+
+###
+POST http://localhost:8080/api/test HTTP/1.1
+content-Type: application/json
+
+{
+
+}
+###
+GET  http://localhost:8080/api/thread HTTP/1.1
+###
+
+###
+GET  http://localhost:8080/api/thread/xyz HTTP/1.1
+###
+
+###
+DELETE   http://localhost:8080/api/thread/xyz HTTP/1.1
+###
+
+
+###
+POST http://localhost:8080/api/chat HTTP/1.1
+content-Type: application/json
+
+{
+    "threadId":"xyz",
+    "message":"what is java?"
+
+}
+###
